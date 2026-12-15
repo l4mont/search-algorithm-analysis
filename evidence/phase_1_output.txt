@@ -1,0 +1,34 @@
+PHASE 1: BASIC TESTING
+Middle: values=[3, 5, 8, 12, 14, 18, 21]; target=12
+  Recursive binary: found=True; index=3; PASS
+  Iterative binary: found=True; index=3; PASS
+  Sequential: found=True; index=3; PASS
+Absent: values=[3, 5, 8, 12, 14, 18, 21]; target=9
+  Recursive binary: found=False; index=-1; PASS
+  Iterative binary: found=False; index=-1; PASS
+  Sequential: found=False; index=-1; PASS
+First: values=[3, 5, 8, 12, 14, 18, 21]; target=3
+  Recursive binary: found=True; index=0; PASS
+  Iterative binary: found=True; index=0; PASS
+  Sequential: found=True; index=0; PASS
+Last: values=[3, 5, 8, 12, 14, 18, 21]; target=21
+  Recursive binary: found=True; index=6; PASS
+  Iterative binary: found=True; index=6; PASS
+  Sequential: found=True; index=6; PASS
+Singleton present: values=[12]; target=12
+  Recursive binary: found=True; index=0; PASS
+  Iterative binary: found=True; index=0; PASS
+  Sequential: found=True; index=0; PASS
+Singleton absent: values=[12]; target=9
+  Recursive binary: found=False; index=-1; PASS
+  Iterative binary: found=False; index=-1; PASS
+  Sequential: found=False; index=-1; PASS
+Empty: values=[]; target=12
+  Recursive binary: found=False; index=-1; PASS
+  Iterative binary: found=False; index=-1; PASS
+  Sequential: found=False; index=-1; PASS
+Duplicates: values=[3, 5, 5, 5, 8]; target=5
+  Recursive binary: found=True; index=2; PASS
+  Iterative binary: found=True; index=2; PASS
+  Sequential: found=True; index=1; PASS
+PASS: 8 cases x 3 algorithms = 24 verified searches.
