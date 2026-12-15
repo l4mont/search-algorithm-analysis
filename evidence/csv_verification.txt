@@ -1,0 +1,5 @@
+PASS: exactly five required sizes, ten distinct trial numbers per size, and 50 total trials.
+PASS: all 15 reported medians recomputed from the ten raw trial times within CSV rounding precision.
+PASS: 150 finite, nonnegative elapsed times; algorithm order and target/index outcomes consistent.
+PASS: each program also checked returned values against its actual list after timing.
+PASS: final measured results came from Phase 3 Ctrl+F5 execution in Visual Studio 2026.

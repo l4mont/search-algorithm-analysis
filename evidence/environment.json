@@ -1,0 +1,13 @@
+{
+  "measured_utc": "2026-12-15T18:25:24+00:00",
+  "operating_system": "Windows 11",
+  "os_version": "10.0.26300",
+  "python": "3.12.14",
+  "implementation": "CPython",
+  "processor": "Intel(R) N200",
+  "seed": 223,
+  "trials_per_size": 10,
+  "timer": "time.perf_counter",
+  "summary": "median",
+  "units": "microseconds"
+}

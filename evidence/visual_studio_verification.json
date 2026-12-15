@@ -1,0 +1,24 @@
+{
+  "ide": "Microsoft Visual Studio Community 2026",
+  "version": "18.10.12201.205",
+  "python_workload_verified": true,
+  "interpreter": "Python 3.12.14",
+  "repository_root_opened": true,
+  "phase_1": {
+    "execution": "Ctrl+F5",
+    "result": "24 verified searches passed",
+    "evidence": "evidence/phase_1_output.txt"
+  },
+  "phase_2": {
+    "execution": "Ctrl+F5",
+    "result": "20 trials, 11 present, 9 absent, 60 verified searches passed",
+    "evidence": "evidence/phase_2_output.txt"
+  },
+  "phase_3": {
+    "execution": "Ctrl+F5",
+    "result": "50 trials, 150 searches passed; all 15 medians independently verified",
+    "evidence": "evidence/phase_3_output.txt",
+    "console_headings_verified": true,
+    "results_file": "phase_3_runtime_analysis/results.csv"
+  }
+}
