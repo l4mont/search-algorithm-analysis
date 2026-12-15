@@ -72,6 +72,8 @@ def main():
              "Median search time in microseconds; generation/sorting/validation excluded.",
              "Size | Recursive binary | Iterative binary | Sequential | Present/Absent"]
     print("Collecting 50 verified trials. Data generation and sorting are not timed.", flush=True)
+    for heading in lines:
+        print(heading, flush=True)
     for size in DATA_SIZES:
         timings = {name: [] for name, _ in ALGORITHMS}
         present_count = 0

@@ -4,11 +4,12 @@
     <SchemaVersion>2.0</SchemaVersion>
     <ProjectGuid>{8344A096-D309-469F-90EE-E46148231400}</ProjectGuid>
     <ProjectHome>.</ProjectHome>
-    <StartupFile>phase_1_basic_testing\main.py</StartupFile>
+    <StartupFile>phase_3_runtime_analysis\main.py</StartupFile>
     <WorkingDirectory>.</WorkingDirectory>
     <OutputPath>.</OutputPath>
     <Name>SearchAnalysis</Name>
     <SearchPath>.</SearchPath>
+    <InterpreterId>MSBuild|Python312|$(MSBuildProjectFullPath)</InterpreterId>
   </PropertyGroup>
   <ItemGroup>
     <Compile Include="algorithms.py" />
@@ -18,6 +19,11 @@
     <Compile Include="phase_2_randomized_testing\main.py" />
     <Compile Include="phase_3_runtime_analysis\__init__.py" />
     <Compile Include="phase_3_runtime_analysis\main.py" />
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="phase_1_basic_testing\" />
+    <Folder Include="phase_2_randomized_testing\" />
+    <Folder Include="phase_3_runtime_analysis\" />
   </ItemGroup>
   <Import Project="$(MSBuildProjectFullPath).user" Condition="Exists('$(MSBuildProjectFullPath).user')" />
   <Import Project="$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v$(VisualStudioVersion)\Python Tools\Microsoft.PythonTools.targets" />
