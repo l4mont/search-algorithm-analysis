@@ -1,0 +1,4 @@
+F5 debugging in Visual Studio Community 2026 stopped at phase_1_basic_testing/main.py line 22 in run_case.
+Locals showed target=12, values=[3, 5, 8, 12, 14, 18, 21], and results={Recursive binary: 3, Iterative binary: 3, Sequential: 3}.
+The breakpoint was removed after inspecting the returned results. Final runtime measurements were collected separately with Ctrl+F5, outside the debugger.
+After removing the breakpoint, continuing with F5 completed all 24 basic searches successfully.

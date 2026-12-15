@@ -20,5 +20,25 @@
     "evidence": "evidence/phase_3_output.txt",
     "console_headings_verified": true,
     "results_file": "phase_3_runtime_analysis/results.csv"
+  },
+  "debugger": {
+    "execution": "F5",
+    "breakpoint": "phase_1_basic_testing/main.py:22",
+    "target": 12,
+    "values": [
+      3,
+      5,
+      8,
+      12,
+      14,
+      18,
+      21
+    ],
+    "results": {
+      "Recursive binary": 3,
+      "Iterative binary": 3,
+      "Sequential": 3
+    },
+    "continued_result": "All 24 basic searches passed after removing the breakpoint and continuing with F5."
   }
 }

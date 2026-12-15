@@ -4,12 +4,11 @@
     <SchemaVersion>2.0</SchemaVersion>
     <ProjectGuid>{8344A096-D309-469F-90EE-E46148231400}</ProjectGuid>
     <ProjectHome>.</ProjectHome>
-    <StartupFile>phase_3_runtime_analysis\main.py</StartupFile>
+    <StartupFile>phase_1_basic_testing\main.py</StartupFile>
     <WorkingDirectory>.</WorkingDirectory>
     <OutputPath>.</OutputPath>
     <Name>SearchAnalysis</Name>
     <SearchPath>.</SearchPath>
-    <InterpreterId>MSBuild|Python312|$(MSBuildProjectFullPath)</InterpreterId>
   </PropertyGroup>
   <ItemGroup>
     <Compile Include="algorithms.py" />
